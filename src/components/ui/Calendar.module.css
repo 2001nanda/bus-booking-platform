@@ -1,0 +1,80 @@
+.calendar {
+    background: white;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-lg);
+    border-radius: var(--radius);
+    padding: 1rem;
+    width: 300px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 50;
+    margin-top: 0.5rem;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.monthTitle {
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.navBtn {
+    padding: 0.25rem;
+    border-radius: 50%;
+    color: var(--text-secondary);
+}
+
+.navBtn:hover {
+    background: #f1f1f1;
+    color: var(--primary);
+}
+
+.weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 2px;
+}
+
+.day {
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.875rem;
+    border-radius: 4px;
+    color: var(--text-primary);
+}
+
+.day:hover {
+    background: #f1f1f1;
+}
+
+.selected {
+    background: var(--primary) !important;
+    color: white !important;
+}
+
+.today {
+    border: 1px solid var(--primary);
+    color: var(--primary);
+}
+
+.emptyDay {
+    height: 36px;
+}

@@ -1,0 +1,51 @@
+.sidebar {
+    background: white;
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    position: sticky;
+    top: 90px;
+    height: fit-content;
+}
+
+.title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+}
+
+.filterGroup {
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 1.5rem;
+}
+
+.filterGroup:last-child {
+    border-bottom: none;
+}
+
+.groupTitle {
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    color: var(--text-primary);
+}
+
+.checkboxLabel {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+    cursor: pointer;
+}
+
+.checkboxLabel input {
+    accent-color: var(--primary);
+}
+
+.checkboxLabel:hover {
+    color: var(--primary);
+}

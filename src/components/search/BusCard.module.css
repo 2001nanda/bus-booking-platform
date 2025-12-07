@@ -1,0 +1,145 @@
+.card {
+    background: white;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    /* Slightly easier to distinguish cards */
+    box-shadow: var(--shadow-sm);
+    /* No hover transform for cards typically, but shadow increase is nice */
+    transition: box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.card:hover {
+    box-shadow: var(--shadow-md);
+    border-color: #d1d1d1;
+}
+
+.mainInfo {
+    padding: 1.5rem;
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr;
+    gap: 1rem;
+    align-items: center;
+}
+
+.operatorName {
+    font-size: 1.125rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.busType {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+}
+
+.amenities {
+    display: flex;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.schedule {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.timeBlock {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.time {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.location {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.duration {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    gap: 0.25rem;
+}
+
+.durationLine {
+    width: 60px;
+    height: 1px;
+    background: var(--border);
+    position: relative;
+}
+
+.priceInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.rating {
+    background: var(--success);
+    color: white;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    margin-bottom: 0.25rem;
+}
+
+.ratingCount {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.actions {
+    background: #f9f9f9;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--border);
+}
+
+.seats {
+    font-size: 0.875rem;
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    .mainInfo {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .priceInfo {
+        align-items: center;
+        margin-top: 1rem;
+    }
+
+    .schedule {
+        gap: 1rem;
+    }
+}
